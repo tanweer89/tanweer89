@@ -63,7 +63,6 @@ I am a **Software Engineer** with strong experience across **IBM Power Systems a
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/Shell-121011?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash"/>
-  <img src="https://img.shields.io/badge/Perl-39457E?style=for-the-badge&logo=perl"/>
 </p>
 
 ---
