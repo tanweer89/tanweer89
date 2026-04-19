@@ -1,8 +1,8 @@
 <!-- ================= HEADER ================= -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Tanweer%20Alam&fontSize=40&fontColor=ffffff&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Md%20Tanweer%20Alam&fontSize=40&fontColor=ffffff&animation=fadeIn" />
 </p>
-
+ 
 <!-- ================= TYPING ANIMATION ================= -->
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&width=600&lines=IBM+Power+Systems+Engineer;IBM+Z+%2F+zOS+Specialist;Automation+Framework+Developer;AI+Integration+Enthusiast" />
